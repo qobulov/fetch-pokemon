@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokemon API</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="pokemonInfo">
+      <h1>Pokemon Information</h1>
+      <select id="pokemonSelect" class="pokemon-select">
+        <option value="">Select a Pokemon</option>
+      </select>
+      <button onclick="fetchSelectedPokemon()">Show Pokemon</button>
+      <img
+        id="pokemonSprite"
+        src=""
+        alt="Pokemon Sprite"
+        style="display: none"
+      />
+
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>
